@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editors and notebooks
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Local runtime files
+*.log
+tempCodeRunnerFile.py
+
+# Large or private project assets
+jobs_dataset_with_features.csv
+clean_resume_data.csv
+resumes/
+designer.pdf
+rf_classifier_job_recommendation.pkl
+tfidf_vectorizer_job_recommendation.pkl
+
+# OS files
+Thumbs.db
+.DS_Store
